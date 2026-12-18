@@ -1,0 +1,34 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='1500' viewBox='0 0 1200 1500'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#151718'/>
+      <stop offset='52%' stop-color='#090b0e'/>
+      <stop offset='100%' stop-color='#140d0c'/>
+    </linearGradient>
+    <radialGradient id='glow' cx='62%' cy='30%' r='45%'>
+      <stop offset='0%' stop-color='#d24e34' stop-opacity='0.24'/>
+      <stop offset='100%' stop-color='#d24e34' stop-opacity='0'/>
+    </radialGradient>
+    <radialGradient id='glow2' cx='30%' cy='72%' r='35%'>
+      <stop offset='0%' stop-color='#7a2a22' stop-opacity='0.20'/>
+      <stop offset='100%' stop-color='#7a2a22' stop-opacity='0'/>
+    </radialGradient>
+  </defs>
+  <rect width='1200' height='1500' fill='url(#bg)'/>
+  <rect width='1200' height='1500' fill='url(#glow)'/>
+  <rect width='1200' height='1500' fill='url(#glow2)'/>
+  <g opacity='0.18' stroke='#dfe7e0' fill='none' stroke-width='1'>
+    <path d='M180 340h240M180 390h240M180 440h240M180 490h180'/>
+    <path d='M700 980h320M700 1030h320M700 1080h260'/>
+    <rect x='150' y='260' width='320' height='320' rx='2'/>
+    <rect x='670' y='900' width='380' height='260' rx='2'/>
+  </g>
+  <g fill='none' stroke='#d24e34' stroke-opacity='0.35' stroke-width='2'>
+    <path d='M940 280 l28 -28 l28 28 l-28 28 z'/>
+    <path d='M220 1100 l26 -26 l26 26 l-26 26 z'/>
+  </g>
+  <text x='96' y='1185' font-family='Georgia, Times New Roman, serif' font-size='148' fill='#f3efe8' letter-spacing='2'>Hishob</text>
+  <text x='100' y='1260' font-family='Arial, Helvetica, sans-serif' font-size='28' fill='#d7d2ca' letter-spacing='10' opacity='0.72'>FARM WORK LEDGER</text>
+  <text x='100' y='1365' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#d7d2ca' letter-spacing='8' opacity='0.42'>FLUTTER  ·  DART  ·  FIREBASE  ·  OFFLINE SYNC</text>
+  <rect x='96' y='1298' width='180' height='2' fill='#d24e34' opacity='0.75'/>
+</svg>
